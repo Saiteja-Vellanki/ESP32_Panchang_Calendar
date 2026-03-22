@@ -1,0 +1,17 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.2\tools/idf_monitor.py -p com4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\sinebyCos_calendar.elf C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.2\tools\idf.py' '-p' 'com4'
+[0;33m--- esp-idf-monitor 1.9.0 on com4 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x4201535e: [0;33mlv_obj_class_create_obj[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/managed_components/lvgl__lvgl/src/core/lv_obj_class.c[0m[0m:[1;31m97[0m
+[0m--- 0x400555cd: [0;33mstrcpy[0m[0m in [0;32mROM[0m
+[0m--- 0x400555e1: [0;33mstrcpy[0m[0m in [0;32mROM[0m
+[0m--- 0x4201535b: [0;33mlv_obj_class_create_obj[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/managed_components/lvgl__lvgl/src/core/lv_obj_class.c[0m[0m:[1;31m97[0m
+[0m--- 0x42014bf1: [0;33mlv_obj_create[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/managed_components/lvgl__lvgl/src/core/lv_obj.c[0m[0m:[1;31m216[0m
+[0m--- 0x4200df73: [0;33mui_calendar_init[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ui_calendar.c[0m[0m:[1;31m460[0m
+[0m--- 0x4200ac35: [0;33mopen_calendar[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c[0m[0m:[1;31m406[0m
+[0m--- 0x4200ac67: [0;33masync_open_calendar[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c[0m[0m:[1;31m108[0m
+[0m--- 0x420200a0: [0;33mlv_async_timer_cb[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/managed_components/lvgl__lvgl/src/misc/lv_async.c[0m[0m:[1;31m103[0m
+[0m--- 0x42020fcd: [0;33mlv_timer_exec[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/managed_components/lvgl__lvgl/src/misc/lv_timer.c[0m[0m:[1;31m313[0m
+[0m--- 0x4202107a: [0;33mlv_timer_handler[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/managed_components/lvgl__lvgl/src/misc/lv_timer.c[0m[0m:[1;31m109[0m
+[0m--- 0x4200cbf9: [0;33mlvgl_task[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/display_driver.c[0m[0m:[1;31m244[0m
+[0m--- 0x4037f2c9: [0;33mvPortTaskWrapper[0m[0m at [0;32mC:/Espressif/frameworks/esp-idf-v5.5.2/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m

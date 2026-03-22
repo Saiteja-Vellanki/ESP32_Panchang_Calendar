@@ -1,0 +1,430 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.2\tools/idf_monitor.py -p com4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\sinebyCos_calendar.elf C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.2\tools\idf.py' '-p' 'com4'
+ (3869) Touch: FT3267 found, chip id=0x11[0;32mI (3971) Display: DisI (53661) wifi:state: run -> init (0x0)[0m
+[0;32mI (53663) wifi:pm stop, total sleep time: 24997839 us / 30643056 us[0m
+
+[0;32mI (53664) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (53664) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (53667) WiFi: Retry 1/10[0m
+[0;32mI (53697) wifi:flush txq[0m
+[0;32mI (53697) wifi:stop sw txq[0m
+[0;32mI (53697) wifi:lmac stop hw txq[0m
+[0;32mI (39) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (39) boot: compile time Mar 21 2026 11:31:41[0m
+[0;32mI (39) boot: Multicore bootloader[0m
+[0;32mI (40) boot: chip revision: v0.1[0m
+[0;32mI (40) boot: efuse block revision: v1.2[0m
+[0;32mI (41) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (41) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (42) boot: Partition Table:[0m
+[0;32mI (42) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (43) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (44) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (45) boot:  2 factory          factory app      00 00 00010000 00e00000[0m
+[0;32mI (47) boot: End of partition table[0m
+[0;32mI (47) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=aa748h (698184) map[0m
+[0;32mI (170) esp_image: segment 1: paddr=000ba770 vaddr=3fc9d100 size=05460h ( 21600) load[0m
+[0;32mI (175) esp_image: segment 2: paddr=000bfbd8 vaddr=40374000 size=00440h (  1088) load[0m
+[0;32mI (176) esp_image: segment 3: paddr=000c0020 vaddr=42000020 size=db600h (898560) map[0m
+[0;32mI (335) esp_image: segment 4: paddr=0019b628 vaddr=40374440 size=18ca4h (101540) load[0m
+[0;32mI (357) esp_image: segment 5: paddr=001b42d4 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (368) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (368) boot: Disabling RNG early entropy source...[0m
+[0;32mI (820) main_task: Started on CPU0[0m
+[0;32mI (821) main_task: Calling app_main()[0m
+[0;32mI (821) Main: SBC-FW v1.4.0 boot[0m
+[0;32mI (856) Main: Loaded 5 reminders total (5 builtin)[0m
+[0;32mI (3884) Touch: FT3267 found, chip id=0x11[0m
+[0;32mI (3885) Display: Display ready 480x480[0m
+[0;32mI (9431) pp: pp rom version: e7ae62f[0m
+[0;32mI (9435) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (9437) wifi:wifi driver task: 3fcee66c, prio:23, stack:6656, core=0[0m
+[0;32mI (9468) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (9469) wifi:wifi certification version: v7.0[0m
+[0;32mI (9469) wifi:config NVS flash: enabled[0m
+[0;32mI (9469) wifi:config nano formatting: disabled[0m
+[0;32mI (9469) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (9470) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (9470) wifi:Init management short buffer num: 32[0m
+[0;32mI (9470) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (9470) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (9471) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (9471) wifi:Init static rx buffer num: 6[0m
+[0;32mI (9471) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (9473) wifi_init: rx ba win: 6[0m
+[0;32mI (9473) wifi_init: accept mbox: 6[0m
+[0;32mI (9473) wifi_init: tcpip mbox: 32[0m
+[0;32mI (9473) wifi_init: udp mbox: 6[0m
+[0;32mI (9473) wifi_init: tcp mbox: 6[0m
+[0;32mI (9474) wifi_init: tcp tx win: 5760[0m
+[0;32mI (9474) wifi_init: tcp rx win: 5760[0m
+[0;32mI (9474) wifi_init: tcp mss: 1440[0m
+[0;32mI (9474) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (9475) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (9477) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (9527) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (9528) wifi:enable tsf[0m
+[0;32mI (9587) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9588) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10589) wifi:state: auth -> init (0x200)[0m
+[0;32mI (10590) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (10592) WiFi: Retry 1/10[0m
+[0;33mW (14009) WiFi: Retry 2/10[0m
+[0;32mI (15116) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15118) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (16118) wifi:state: auth -> init (0x200)[0m
+[0;32mI (16120) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (16121) WiFi: Retry 3/10[0m
+[0;33mW (20537) WiFi: Retry 4/10[0m
+[0;32mI (22592) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (22594) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (23595) wifi:state: auth -> init (0x200)[0m
+[0;32mI (23597) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (23598) WiFi: Retry 5/10[0m
+[0;33mW (28014) WiFi: Retry 6/10[0m
+[0;33mW (29532) WiFi: Connection failed[0m
+[0;32mI (29533) wifi:flush txq[0m
+[0;32mI (29534) wifi:stop sw txq[0m
+[0;32mI (29534) wifi:lmac stop hw txq[0m
+[0;32mI (31539) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (31540) wifi:enable tsf[0m
+[0;32mI (31604) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (31605) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (32606) wifi:state: auth -> init (0x200)[0m
+[0;32mI (32608) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (32609) WiFi: Retry 1/10[0m
+[0;33mW (36025) WiFi: Retry 2/10[0m
+[0;32mI (37133) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (37135) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (38136) wifi:state: auth -> init (0x200)[0m
+[0;32mI (38137) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (38139) WiFi: Retry 3/10[0m
+[0;33mW (42556) WiFi: Retry 4/10[0m
+[0;32mI (44609) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (44611) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (45612) wifi:state: auth -> init (0x200)[0m
+[0;32mI (45613) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (45614) WiFi: Retry 5/10[0m
+[0;33mW (50031) WiFi: Retry 6/10[0m
+[0;33mW (51543) WiFi: Connection failed[0m
+[0;32mI (51544) wifi:flush txq[0m
+[0;32mI (51545) wifi:stop sw txq[0m
+[0;32mI (51545) wifi:lmac stop hw txq[0m
+[0;33mW (51546) WiFi: Saved creds failed twice, launching portal[0m
+[0;32mI (53551) wifi:mode : sta (f4:12:fa:cf:1d:3c) + softAP (f4:12:fa:cf:1d:3d)[0m
+[0;32mI (53553) wifi:enable tsf[0m
+[0;32mI (53554) wifi:Total power save buffer number: 16[0m
+[0;32mI (53555) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (53556) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (53561) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (53623) wifi:ap channel adjust o:6,1 n:1,1[0m
+[0;32mI (53624) wifi:new:<1,0>, old:<6,1>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;32mI (53625) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (53860) wifi:sta_scan: STA is connecting, scan are not allowed![0m
+[0;32mI (53861) WiFi: Found 0 networks[0m
+[0;32mI (53865) WiFi: Portal at 192.168.4.1[0m
+[0;32mI (53866) WiFi: Portal running — waiting for credentials[0m
+[0;32mI (54626) wifi:state: auth -> init (0x200)[0m
+[0;32mI (54627) wifi:new:<1,0>, old:<1,0>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;33mW (54629) WiFi: Retry 7/10[0m
+[0;33mW (59472) WiFi: Retry 8/10[0m
+[0;32mI (61506) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;32mI (61507) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (62508) wifi:state: auth -> init (0x200)[0m
+[0;32mI (62510) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;33mW (62512) WiFi: Retry 9/10[0m
+[0;33mW (67357) WiFi: Retry 10/10[0m
+[0;32mI (69391) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;32mI (69393) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (69399) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (70400) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (70401) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;32mI (143565) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;32mI (143568) wifi:station: 6a:89:3e:d6:88:bf join, AID=1, bgn, 40U[0m
+[0;32mI (143986) wifi:<ba-add>idx:2 (ifx:1, 6a:89:3e:d6:88:bf), tid:0, ssn:0, winSize:64[0m
+[0;32mI (144252) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (160239) WiFi: Found 3 networks[0m
+[0;32mI (173531) WiFi: Portal creds: ssid='Saiteja'[0m
+[0;32mI (173534) WiFi: Creds saved: Saiteja[0m
+[0;32mI (175054) wifi:station: 6a:89:3e:d6:88:bf leave, AID = 1, reason = 2, bss_flags is 33786979, bss:0x3fcdb1bc[0m
+[0;32mI (175056) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;32mI (175057) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (175058) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;32mI (175171) wifi:flush txq[0m
+[0;32mI (175171) wifi:stop sw txq[0m
+[0;32mI (175172) wifi:lmac stop hw txq[0m
+[0;32mI (175376) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (175377) wifi:enable tsf[0m
+[0;32mI (175482) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:6, snd_ch_cfg:0x0[0m
+[0;32mI (175483) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (175501) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (175515) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (176583) wifi:connected with Saiteja, aid = 1, channel 1, BW20, bssid = 82:ca:e7:a4:6b:e7[0m
+[0;32mI (176585) wifi:security: WPA2-PSK, phy: bgn, rssi: -65[0m
+[0;32mI (176585) wifi:pm start, type: 1[0m
+
+[0;32mI (176585) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (176587) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (176606) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (176608) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (176615) wifi:<ba-add>idx:0 (ifx:0, 82:ca:e7:a4:6b:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (178120) WiFi: Connected: Saiteja[0m
+[0;32mI (178121) esp_netif_handlers: sta ip: 192.168.29.133, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (178137) Main: Loaded 5 reminders total (5 builtin)[0m
+[0;32mI (178138) Main: Boot complete[0m
+[0;33mW (188122) NTP: Sync timeout, retrying...[0m
+[0;33mW (198122) NTP: Sync timeout, retrying...[0m
+[0;33mW (208122) NTP: Sync timeout, retrying...[0m
+[0;33mW (218122) NTP: Sync timeout, retrying...[0m
+[0;33mW (228122) NTP: Sync timeout, retrying...[0m
+[0;33mW (238122) NTP: Sync timeout, retrying...[0m
+[0;33mW (238122) NTP: Time still invalid (1970), waiting DNS...[0m
+[0;32mI (255258) NTP: Time synchronized[0m
+[0;32mI (256488) GeoLoc: Geo response: {"city":"Hyderabad","lat":17.3843,"lon":78.4583}[0m
+[0;32mI (256492) GeoLoc: Location: Hyderabad (17.3843, 78.4583)[0m
+[0;32mI (256792) Panchang: Device time: 21-03-2026 11:38:08 IST (wday=6)[0m
+[0;32mI (256794) Panchang: URL: https://www.drikpanchang.com/panchang/day-panchang.html?geoname-id=1269750&lang=en&date=21-03-2026  city: Hyderabad[0m
+[0;32mI (256796) Panchang: Fetching: https://www.drikpanchang.com/panchang/day-panchang.html?geoname-id=1269750&lang=en&date=21-03-2026[0m
+[0;32mI (256849) wifi:<ba-add>idx:1 (ifx:0, 82:ca:e7:a4:6b:e7), tid:3, ssn:0, winSize:64[0m
+[0;32mI (257048) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (259505) Panchang: HTTP 200, len=65231[0m
+[0;32mI (259506) Panchang: HTML tail[-500]:  dpTableValue">Mrigashira <span class=dpOffColor>upto</span> 11:52 <span class="dpTimeStamp">PM</span><img src="/images/panchangam/nakshatra/pada/icon_nakshatra_pada_fourth.svg" alt="Fourth Nakshatra Pada" class="dpTableElementImage"></div></div><div class="dpTableRow"><div class="dpTableCell dpTableKey">Surya Nakshatra</div><div class="dpTableCell dpTableValue">Dhanishtha <span class=dpOffColor>upto</span> 07:36 <span class="dpTimeStamp">AM</span>, <span class="dpInlineBlock">Jan 22</span><img [0m
+[0;32mI (259516) Panchang: Found 'dpPanchang' at offset 49620: dpPanchangamCanvas" id="dp-panchangam-shuddhi-canvas"></canvas></div><div class="dpTableCardWrapper"><div class="dpSunriseMoonriseCardWrapper"><h3 class="dpTableCardTitle">Sunrise and Moonrise</h3><sp[0m
+[0;32mI (259529) Panchang: Anchored at offset 49701, context: dpTableCardWrapper"><div class="dpSunriseMoonriseCardWrapper"><h3 class="dpTable[0m
+[0;32mI (259543) Panchang: Parsing section of 30000 bytes[0m
+[0;32mI (259543) PParser: key[00]=[Sunrise][0m
+[0;32mI (259543) PParser: key[01]=[Moonrise][0m
+[0;32mI (259543) PParser: key[02]=[Tithi][0m
+[0;32mI (259544) PVal: Key matched [Tithi], val_div=found[0m
+[0;32mI (259545) PParser: key[00]=[Sunrise][0m
+[0;32mI (259545) PParser: key[01]=[Moonrise][0m
+[0;32mI (259546) PParser: key[02]=[Tithi][0m
+[0;32mI (259546) PParser: key[04]=[Yoga][0m
+[0;32mI (259546) PParser: key[06]=[Weekday][0m
+[0;32mI (259546) PParser: key[07]=[Paksha][0m
+[0;32mI (259547) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259547) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259547) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259547) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259547) PParser: key[12]=[Raja][0m
+[0;32mI (259547) PParser: key[13]=[Mantri][0m
+[0;32mI (259548) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259548) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259548) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259548) PParser: key[17]=[Moonsign][0m
+[0;32mI (259549) PParser: key[19]=[Sunsign][0m
+[0;32mI (259549) PParser: key[20]=[Surya Nakshatra][0m
+[0;32mI (259549) PParser: key[00]=[Sunrise][0m
+[0;32mI (259549) PParser: key[01]=[Moonrise][0m
+[0;32mI (259549) PParser: key[02]=[Tithi][0m
+[0;32mI (259550) PParser: key[04]=[Yoga][0m
+[0;32mI (259551) PParser: key[00]=[Sunrise][0m
+[0;32mI (259551) PParser: key[01]=[Moonrise][0m
+[0;32mI (259551) PParser: key[02]=[Tithi][0m
+[0;32mI (259552) PParser: key[04]=[Yoga][0m
+[0;32mI (259552) PParser: key[06]=[Weekday][0m
+[0;32mI (259552) PParser: key[07]=[Paksha][0m
+[0;32mI (259552) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259552) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259553) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259553) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259553) PParser: key[12]=[Raja][0m
+[0;32mI (259553) PParser: key[13]=[Mantri][0m
+[0;32mI (259553) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259553) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259554) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259554) PParser: key[17]=[Moonsign][0m
+[0;32mI (259554) PParser: key[19]=[Sunsign][0m
+[0;32mI (259554) PParser: key[20]=[Surya Nakshatra][0m
+[0;32mI (259555) PParser: key[00]=[Sunrise][0m
+[0;32mI (259555) PParser: key[01]=[Moonrise][0m
+[0;32mI (259555) PParser: key[02]=[Tithi][0m
+[0;32mI (259555) PParser: key[04]=[Yoga][0m
+[0;32mI (259556) PParser: key[06]=[Weekday][0m
+[0;32mI (259557) PParser: key[00]=[Sunrise][0m
+[0;32mI (259557) PParser: key[01]=[Moonrise][0m
+[0;32mI (259557) PParser: key[02]=[Tithi][0m
+[0;32mI (259558) PParser: key[04]=[Yoga][0m
+[0;32mI (259558) PParser: key[06]=[Weekday][0m
+[0;32mI (259558) PParser: key[07]=[Paksha][0m
+[0;32mI (259559) PParser: key[00]=[Sunrise][0m
+[0;32mI (259559) PParser: key[01]=[Moonrise][0m
+[0;32mI (259559) PParser: key[02]=[Tithi][0m
+[0;32mI (259559) PParser: key[04]=[Yoga][0m
+[0;32mI (259560) PParser: key[06]=[Weekday][0m
+[0;32mI (259560) PParser: key[07]=[Paksha][0m
+[0;32mI (259560) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259560) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259560) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259560) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259561) PParser: key[12]=[Raja][0m
+[0;32mI (259561) PParser: key[13]=[Mantri][0m
+[0;32mI (259561) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259561) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259561) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259561) PParser: key[17]=[Moonsign][0m
+[0;32mI (259562) PParser: key[19]=[Sunsign][0m
+[0;32mI (259562) PParser: key[20]=[Surya Nakshatra][0m
+[0;32mI (259562) PParser: key[00]=[Sunrise][0m
+[0;32mI (259562) PParser: key[01]=[Moonrise][0m
+[0;32mI (259562) PParser: key[02]=[Tithi][0m
+[0;32mI (259563) PParser: key[04]=[Yoga][0m
+[0;32mI (259563) PParser: key[06]=[Weekday][0m
+[0;32mI (259563) PParser: key[07]=[Paksha][0m
+[0;32mI (259563) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259563) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259564) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259564) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259564) PParser: key[12]=[Raja][0m
+[0;32mI (259564) PParser: key[13]=[Mantri][0m
+[0;32mI (259564) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259564) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259565) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259565) PParser: key[17]=[Moonsign][0m
+[0;32mI (259565) PParser: key[00]=[Sunrise][0m
+[0;32mI (259565) PParser: key[01]=[Moonrise][0m
+[0;32mI (259565) PParser: key[02]=[Tithi][0m
+[0;32mI (259566) PParser: key[04]=[Yoga][0m
+[0;32mI (259566) PParser: key[06]=[Weekday][0m
+[0;32mI (259566) PParser: key[07]=[Paksha][0m
+[0;32mI (259566) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259566) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259567) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259567) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259567) PParser: key[12]=[Raja][0m
+[0;32mI (259567) PParser: key[13]=[Mantri][0m
+[0;32mI (259567) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259567) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259568) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259568) PParser: key[17]=[Moonsign][0m
+[0;32mI (259568) PParser: key[19]=[Sunsign][0m
+[0;32mI (259568) PParser: key[00]=[Sunrise][0m
+[0;32mI (259568) PParser: key[01]=[Moonrise][0m
+[0;32mI (259569) PParser: key[02]=[Tithi][0m
+[0;32mI (259569) PParser: key[04]=[Yoga][0m
+[0;32mI (259569) PParser: key[06]=[Weekday][0m
+[0;32mI (259569) PParser: key[07]=[Paksha][0m
+[0;32mI (259569) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259570) PParser: key[00]=[Sunrise][0m
+[0;32mI (259570) PParser: key[01]=[Moonrise][0m
+[0;32mI (259570) PParser: key[02]=[Tithi][0m
+[0;32mI (259571) PParser: key[04]=[Yoga][0m
+[0;32mI (259571) PParser: key[06]=[Weekday][0m
+[0;32mI (259571) PParser: key[07]=[Paksha][0m
+[0;32mI (259571) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259571) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259572) PParser: key[00]=[Sunrise][0m
+[0;32mI (259572) PParser: key[01]=[Moonrise][0m
+[0;32mI (259573) PParser: key[02]=[Tithi][0m
+[0;32mI (259573) PParser: key[04]=[Yoga][0m
+[0;32mI (259573) PParser: key[06]=[Weekday][0m
+[0;32mI (259573) PParser: key[07]=[Paksha][0m
+[0;32mI (259573) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259573) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259574) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259574) PParser: key[00]=[Sunrise][0m
+[0;32mI (259575) PParser: key[01]=[Moonrise][0m
+[0;32mI (259575) PParser: key[02]=[Tithi][0m
+[0;32mI (259575) PParser: key[04]=[Yoga][0m
+[0;32mI (259575) PParser: key[06]=[Weekday][0m
+[0;32mI (259575) PParser: key[07]=[Paksha][0m
+[0;32mI (259576) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259576) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259576) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259576) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259577) PParser: key[00]=[Sunrise][0m
+[0;32mI (259578) PParser: key[00]=[Sunrise][0m
+[0;32mI (259578) PParser: key[01]=[Moonrise][0m
+[0;32mI (259578) PParser: key[02]=[Tithi][0m
+[0;32mI (259579) PParser: key[04]=[Yoga][0m
+[0;32mI (259579) PParser: key[06]=[Weekday][0m
+[0;32mI (259579) PParser: key[07]=[Paksha][0m
+[0;32mI (259579) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259579) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259579) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259580) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259580) PParser: key[12]=[Raja][0m
+[0;32mI (259580) PParser: key[13]=[Mantri][0m
+[0;32mI (259580) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259580) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259580) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259581) PParser: key[17]=[Moonsign][0m
+[0;32mI (259581) PParser: key[19]=[Sunsign][0m
+[0;32mI (259581) PParser: key[20]=[Surya Nakshatra][0m
+[0;32mI (259581) PParser: key[00]=[Sunrise][0m
+[0;32mI (259581) PParser: key[01]=[Moonrise][0m
+[0;32mI (259583) PParser: key[00]=[Sunrise][0m
+[0;32mI (259583) PParser: key[01]=[Moonrise][0m
+[0;32mI (259583) PParser: key[02]=[Tithi][0m
+[0;32mI (259583) PParser: key[04]=[Yoga][0m
+[0;32mI (259583) PParser: key[06]=[Weekday][0m
+[0;32mI (259584) PParser: key[07]=[Paksha][0m
+[0;32mI (259584) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259584) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259584) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259584) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259584) PParser: key[12]=[Raja][0m
+[0;32mI (259584) PParser: key[13]=[Mantri][0m
+[0;32mI (259585) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259585) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259585) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259585) PParser: key[17]=[Moonsign][0m
+[0;32mI (259585) PParser: key[19]=[Sunsign][0m
+[0;32mI (259586) PParser: key[20]=[Surya Nakshatra][0m
+[0;32mI (259586) PParser: key[00]=[Sunrise][0m
+[0;32mI (259586) PParser: key[01]=[Moonrise][0m
+[0;32mI (259586) PParser: key[02]=[Tithi][0m
+[0;32mI (259586) PParser: key[04]=[Yoga][0m
+[0;32mI (259587) PParser: key[06]=[Weekday][0m
+[0;32mI (259587) PParser: key[07]=[Paksha][0m
+[0;32mI (259587) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259587) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259587) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259587) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259587) PParser: key[12]=[Raja][0m
+[0;32mI (259588) PParser: key[13]=[Mantri][0m
+[0;32mI (259588) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259588) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259588) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259588) PParser: key[17]=[Moonsign][0m
+[0;32mI (259589) PParser: key[19]=[Sunsign][0m
+[0;32mI (259589) PParser: key[20]=[Surya Nakshatra][0m
+[0;32mI (259589) PParser: key[00]=[Sunrise][0m
+[0;32mI (259589) PParser: key[01]=[Moonrise][0m
+[0;32mI (259589) PParser: key[02]=[Tithi][0m
+[0;32mI (259589) PParser: key[04]=[Yoga][0m
+[0;32mI (259590) PParser: key[06]=[Weekday][0m
+[0;32mI (259590) PParser: key[07]=[Paksha][0m
+[0;32mI (259590) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259590) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259590) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259590) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259591) PParser: key[12]=[Raja][0m
+[0;32mI (259591) PParser: key[13]=[Mantri][0m
+[0;32mI (259591) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259591) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259591) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259591) PParser: key[17]=[Moonsign][0m
+[0;32mI (259592) PParser: key[19]=[Sunsign][0m
+[0;32mI (259592) PParser: key[20]=[Surya Nakshatra][0m
+[0;32mI (259592) PParser: key[00]=[Sunrise][0m
+[0;32mI (259592) PParser: key[01]=[Moonrise][0m
+[0;32mI (259592) PParser: key[02]=[Tithi][0m
+[0;32mI (259593) PParser: key[04]=[Yoga][0m
+[0;32mI (259593) PParser: key[06]=[Weekday][0m
+[0;32mI (259593) PParser: key[07]=[Paksha][0m
+[0;32mI (259593) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (259593) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (259593) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (259594) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (259594) PParser: key[12]=[Raja][0m
+[0;32mI (259594) PParser: key[13]=[Mantri][0m
+[0;32mI (259594) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (259594) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (259594) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (259595) PParser: key[17]=[Moonsign][0m
+[0;32mI (259595) PParser: key[19]=[Sunsign][0m
+[0;32mI (259595) PParser: key[20]=[Surya Nakshatra][0m
+[0;32mI (259609) Panchang: Vara overridden: wday=6 -> Shanivara[0m
+[0;32mI (259609) Panchang: Parsed: tithi=[upto] nak=[upto] yoga=[upto] kar=[Priti] paksha=[Shukla Paksha] vara=[Shanivara] sunrise=[07:42][0m

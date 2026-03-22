@@ -1,0 +1,275 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.2\tools/idf_monitor.py -p com4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\sinebyCos_calendar.elf C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.2\tools\idf.py' '-p' 'com4'
+[0;32mI (885) main_task: Started on CPU0[0m[0;32mI (886) main_task: Calling aI (3942) Touch: FT3267 found, chip id=0x11[0m[0;32mI (4044) Display: DisI (4130) Splash: Logo in frame buffer[0m
+[0;32mI (4134) Splash: Splash ready[0m
+[0;32mI (39) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (39) boot: compile time Mar 15 2026 08:23:43[0m
+[0;32mI (40) boot: Multicore bootloader[0m
+[0;32mI (40) boot: chip revision: v0.1[0m
+[0;32mI (40) boot: efuse block revision: v1.2[0m
+[0;32mI (41) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (41) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (42) boot: Partition Table:[0m
+[0;32mI (42) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (45) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (46) boot:  2 factory          factory app      00 00 00010000 00e00000[0m
+[0;32mI (48) boot: End of partition table[0m
+[0;32mI (48) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=119c38h (1154104) map[0m
+[0;32mI (251) esp_image: segment 1: paddr=00129c60 vaddr=3fc9d100 size=053f0h ( 21488) load[0m
+[0;32mI (256) esp_image: segment 2: paddr=0012f058 vaddr=40374000 size=00fc0h (  4032) load[0m
+[0;32mI (258) esp_image: segment 3: paddr=00130020 vaddr=42000020 size=d9068h (888936) map[0m
+[0;32mI (415) esp_image: segment 4: paddr=00209090 vaddr=40374fc0 size=18124h ( 98596) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=002211bc vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (448) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (448) boot: Disabling RNG early entropy source...[0m
+[0;32mI (899) main_task: Started on CPU0[0m
+[0;32mI (900) main_task: Calling app_main()[0m
+[0;32mI (900) Main: SBC-FW v1.4.0 boot[0m
+[0;32mI (3956) Touch: FT3267 found, chip id=0x11[0m
+[0;32mI (3957) Display: Display ready 480x480[0m
+[0;32mI (3957) Splash: Splash start[0m
+[0;32mI (4043) Splash: Logo in frame buffer[0m
+[0;32mI (4046) Splash: Splash ready[0m
+[0;32mI (14832) pp: pp rom version: e7ae62f[0m
+[0;32mI (14836) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (14838) wifi:wifi driver task: 3fced674, prio:23, stack:6656, core=0[0m
+[0;32mI (14870) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (14870) wifi:wifi certification version: v7.0[0m
+[0;32mI (14871) wifi:config NVS flash: enabled[0m
+[0;32mI (14871) wifi:config nano formatting: disabled[0m
+[0;32mI (14871) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (14872) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (14872) wifi:Init management short buffer num: 32[0m
+[0;32mI (14872) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (14872) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (14873) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (14873) wifi:Init static rx buffer num: 6[0m
+[0;32mI (14873) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (14874) wifi_init: rx ba win: 6[0m
+[0;32mI (14875) wifi_init: accept mbox: 6[0m
+[0;32mI (14875) wifi_init: tcpip mbox: 32[0m
+[0;32mI (14875) wifi_init: udp mbox: 6[0m
+[0;32mI (14875) wifi_init: tcp mbox: 6[0m
+[0;32mI (14875) wifi_init: tcp tx win: 5760[0m
+[0;32mI (14875) wifi_init: tcp rx win: 5760[0m
+[0;32mI (14875) wifi_init: tcp mss: 1440[0m
+[0;32mI (14875) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (14876) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (14878) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (14927) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (14929) wifi:enable tsf[0m
+[0;32mI (15011) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15013) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (15016) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (15031) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (15083) wifi:connected with Saiteja, aid = 1, channel 1, BW20, bssid = 82:ca:e7:a4:6b:e7[0m
+[0;32mI (15085) wifi:security: WPA2-PSK, phy: bgn, rssi: -64[0m
+[0;32mI (15085) wifi:pm start, type: 1[0m
+
+[0;32mI (15086) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (15087) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (15102) wifi:<ba-add>idx:0 (ifx:0, 82:ca:e7:a4:6b:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (15111) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (15113) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (16116) WiFi: Connected: Saiteja[0m
+[0;32mI (16117) esp_netif_handlers: sta ip: 192.168.29.133, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (16132) Main: Boot complete[0m
+[0;32mI (19623) NTP: Time synchronized[0m
+Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  1 register dump:
+PC      : 0x42015326  PS      : 0x00060e30  A0      : 0x82014bbc  A1      : 0x3fccf7c0  
+A2      : 0x3fcb7408  A3      : 0x3fcb0cec  A4      : 0x00000000  A5      : 0x00000000  
+A6      : 0x00000024  A7      : 0x3fcb0d88  A8      : 0x000000bc  A9      : 0x00000000  
+A10     : 0x3fffffff  A11     : 0x000000c0  A12     : 0x00000009  A13     : 0x00000000  
+A14     : 0x3c1d88c4  A15     : 0x000027e0  SAR     : 0x0000001e  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x000000bc  LBEG    : 0x400555cd  LEND    : 0x400555e1  LCOUNT  : 0xffffffff  
+
+
+Backtrace: 0x42015323:0x3fccf7c0 0x42014bb9:0x3fccf7e0 0x4200df43:0x3fccf800 0x4200ab9d:0x3fccf860 0x4200abcf:0x3fccf880 0x42020068:0x3fccf8a0 0x42020f95:0x3fccf8c0 0x42021042:0x3fccf8e0 0x4200cbc9:0x3fccf900 0x4037f2c9:0x3fccf920
+
+
+
+
+ELF file SHA256: 6a90f7500
+
+ReboRebooting...
+[0;32mI (39) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (39) boot: compile time Mar 15 2026 08:23:43[0m
+[0;32mI (39) boot: Multicore bootloader[0m
+[0;32mI (40) boot: chip revision: v0.1[0m
+[0;32mI (40) boot: efuse block revision: v1.2[0m
+[0;32mI (42) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (42) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (46) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (47) boot:  2 factory          factory app      00 00 00010000 00e00000[0m
+[0;32mI (49) boot: End of partition table[0m
+[0;32mI (49) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=119c38h (1154104) map[0m
+[0;32mI (253) esp_image: segment 1: paddr=00129c60 vaddr=3fc9d100 size=053f0h ( 21488) load[0m
+[0;32mI (258) esp_image: segment 2: paddr=0012f058 vaddr=40374000 size=00fc0h (  4032) load[0m
+[0;32mI (260) esp_image: segment 3: paddr=00130020 vaddr=42000020 size=d9068h (888936) map[0m
+[0;32mI (418) esp_image: segment 4: paddr=00209090 vaddr=40374fc0 size=18124h ( 98596) load[0m
+[0;32mI (439) esp_image: segment 5: paddr=002211bc vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (450) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (450) boot: Disabling RNG early entropy source...[0m
+[0;32mI (902) main_task: Started on CPU0[0m
+[0;32mI (903) main_task: Calling app_main()[0m
+[0;32mI (903) Main: SBC-FW v1.4.0 boot[0m
+[0;32mI (3959) Touch: FT3267 found, chip id=0x11[0m
+[0;32mI (3960) Display: Display ready 480x480[0m
+[0;32mI (3960) Splash: Splash start[0m
+[0;32mI (4046) Splash: Logo in frame buffer[0m
+[0;32mI (4049) Splash: Splash ready[0m
+[0;32mI (14835) pp: pp rom version: e7ae62f[0m
+[0;32mI (14839) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (14841) wifi:wifi driver task: 3fced674, prio:23, stack:6656, core=0[0m
+[0;32mI (14873) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (14873) wifi:wifi certification version: v7.0[0m
+[0;32mI (14874) wifi:config NVS flash: enabled[0m
+[0;32mI (14874) wifi:config nano formatting: disabled[0m
+[0;32mI (14874) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (14875) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (14875) wifi:Init management short buffer num: 32[0m
+[0;32mI (14875) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (14875) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (14876) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (14876) wifi:Init static rx buffer num: 6[0m
+[0;32mI (14876) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (14877) wifi_init: rx ba win: 6[0m
+[0;32mI (14878) wifi_init: accept mbox: 6[0m
+[0;32mI (14878) wifi_init: tcpip mbox: 32[0m
+[0;32mI (14878) wifi_init: udp mbox: 6[0m
+[0;32mI (14878) wifi_init: tcp mbox: 6[0m
+[0;32mI (14878) wifi_init: tcp tx win: 5760[0m
+[0;32mI (14878) wifi_init: tcp rx win: 5760[0m
+[0;32mI (14878) wifi_init: tcp mss: 1440[0m
+[0;32mI (14878) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (14879) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (14881) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (14931) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (14933) wifi:enable tsf[0m
+[0;32mI (14944) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (14945) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (15946) wifi:state: auth -> init (0x200)[0m
+[0;32mI (15948) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (15949) WiFi: Retry 1/5[0m
+[0;33mW (19365) WiFi: Retry 2/5[0m
+[0;32mI (20393) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (20395) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (20403) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (20416) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (20726) wifi:connected with Saiteja, aid = 1, channel 1, BW20, bssid = 82:ca:e7:a4:6b:e7[0m
+[0;32mI (20728) wifi:security: WPA2-PSK, phy: bgn, rssi: -68[0m
+[0;32mI (20728) wifi:pm start, type: 1[0m
+
+[0;32mI (20728) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (20730) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (20800) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (20802) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (20954) wifi:<ba-add>idx:0 (ifx:0, 82:ca:e7:a4:6b:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (22003) WiFi: Connected: Saiteja[0m
+[0;32mI (22004) esp_netif_handlers: sta ip: 192.168.29.133, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (22020) Main: Boot complete[0m
+[0;32mI (23782) NTP: Time synchronized[0m
+Guru Meditation Error: Core  1 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  1 register dump:
+PC      : 0x42015326  PS      : 0x00060830  A0      : 0x82014bbc  A1      : 0x3fccf7c0  
+A2      : 0x3fcb7408  A3      : 0x3fcb0cec  A4      : 0x00000000  A5      : 0x00000000  
+A6      : 0x00000024  A7      : 0x3fcb0d88  A8      : 0x000000bc  A9      : 0x00000000  
+A10     : 0x3fffffff  A11     : 0x000000c0  A12     : 0x00000009  A13     : 0x00000000  
+A14     : 0x3c1d88c4  A15     : 0x000027e0  SAR     : 0x0000001e  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x000000bc  LBEG    : 0x400555cd  LEND    : 0x400555e1  LCOUNT  : 0xffffffff  
+
+
+Backtrace: 0x42015323:0x3fccf7c0 0x42014bb9:0x3fccf7e0 0x4200df43:0x3fccf800 0x4200ab9d:0x3fccf860 0x4200abcf:0x3fccf880 0x42020068:0x3fccf8a0 0x42020f95:0x3fccf8c0 0x42021042:0x3fccf8e0 0x4200cbc9:0x3fccf900 0x4037f2c9:0x3fccf920
+
+
+
+
+ELF file SHA256: 6a90f7500
+
+ReboRebooting...
+[0;32mI (39) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (39) boot: compile time Mar 15 2026 08:23:43[0m
+[0;32mI (39) boot: Multicore bootloader[0m
+[0;32mI (40) boot: chip revision: v0.1[0m
+[0;32mI (40) boot: efuse block revision: v1.2[0m
+[0;32mI (41) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (41) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (42) boot: Partition Table:[0m
+[0;32mI (42) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (43) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (44) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (45) boot:  2 factory          factory app      00 00 00010000 00e00000[0m
+[0;32mI (47) boot: End of partition table[0m
+[0;32mI (47) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=119c38h (1154104) map[0m
+[0;32mI (251) esp_image: segment 1: paddr=00129c60 vaddr=3fc9d100 size=053f0h ( 21488) load[0m
+[0;32mI (257) esp_image: segment 2: paddr=0012f058 vaddr=40374000 size=00fc0h (  4032) load[0m
+[0;32mI (258) esp_image: segment 3: paddr=00130020 vaddr=42000020 size=d9068h (888936) map[0m
+[0;32mI (416) esp_image: segment 4: paddr=00209090 vaddr=40374fc0 size=18124h ( 98596) load[0m
+[0;32mI (437) esp_image: segment 5: paddr=002211bc vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (448) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (448) boot: Disabling RNG early entropy source...[0m
+[0;32mI (899) main_task: Started on CPU0[0m
+[0;32mI (900) main_task: Calling app_main()[0m
+[0;32mI (900) Main: SBC-FW v1.4.0 boot[0m
+[0;32mI (3956) Touch: FT3267 found, chip id=0x11[0m
+[0;32mI (3957) Display: Display ready 480x480[0m
+[0;32mI (3957) Splash: Splash start[0m
+[0;32mI (4043) Splash: Logo in frame buffer[0m
+[0;32mI (4046) Splash: Splash ready[0m
+[0;32mI (14832) pp: pp rom version: e7ae62f[0m
+[0;32mI (14836) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (14838) wifi:wifi driver task: 3fced674, prio:23, stack:6656, core=0[0m
+[0;32mI (14870) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (14870) wifi:wifi certification version: v7.0[0m
+[0;32mI (14871) wifi:config NVS flash: enabled[0m
+[0;32mI (14871) wifi:config nano formatting: disabled[0m
+[0;32mI (14871) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (14872) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (14872) wifi:Init management short buffer num: 32[0m
+[0;32mI (14872) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (14872) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (14873) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (14873) wifi:Init static rx buffer num: 6[0m
+[0;32mI (14873) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (14874) wifi_init: rx ba win: 6[0m
+[0;32mI (14875) wifi_init: accept mbox: 6[0m
+[0;32mI (14875) wifi_init: tcpip mbox: 32[0m
+[0;32mI (14875) wifi_init: udp mbox: 6[0m
+[0;32mI (14875) wifi_init: tcp mbox: 6[0m
+[0;32mI (14875) wifi_init: tcp tx win: 5760[0m
+[0;32mI (14875) wifi_init: tcp rx win: 5760[0m
+[0;32mI (14875) wifi_init: tcp mss: 1440[0m
+[0;32mI (14875) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (14876) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (14878) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (14929) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (14930) wifi:enable tsf[0m
+[0;32mI (14941) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (14943) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (14952) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (14966) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (15055) wifi:connected with Saiteja, aid = 1, channel 1, BW20, bssid = 82:ca:e7:a4:6b:e7[0m
+[0;32mI (15057) wifi:security: WPA2-PSK, phy: bgn, rssi: -67[0m
+[0;32mI (15057) wifi:pm start, type: 1[0m
+
+[0;32mI (15057) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (15059) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (15074) wifi:<ba-add>idx:0 (ifx:0, 82:ca:e7:a4:6b:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (15128) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (15131) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (16085) WiFi: Connected: Saiteja[0m
+[0;32mI (16086) esp_netif_handlers: sta ip: 192.168.29.133, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (16100) Main: Boot complete[0m
+[0;32mI (49140) NTP: Time synchronized[0m

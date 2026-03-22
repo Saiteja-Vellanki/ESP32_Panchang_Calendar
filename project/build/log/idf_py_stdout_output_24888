@@ -1,0 +1,77 @@
+Command: ninja all
+[1/13] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.2/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5350 bytes. 0x2cb0 bytes (35%) free.
+[2/13] No install step for 'bootloader'
+[3/13] Completed 'bootloader'
+[4/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ntp_sync.c.obj
+In file included from C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:4:
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c: In function 'ntp_init':
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:24:13: warning: excess elements in array initializer
+   24 |             "time.google.com",
+      |             ^~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/components/esp_netif/include/esp_netif_sntp.h:46:24: note: in definition of macro 'ESP_NETIF_SNTP_DEFAULT_CONFIG_MULTIPLE'
+   46 |             .servers = list_of_servers,                 \
+      |                        ^~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:22:9: note: in expansion of macro 'ESP_SNTP_SERVER_LIST'
+   22 |         ESP_SNTP_SERVER_LIST(
+      |         ^~~~~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:24:13: note: (near initialization for 'config.servers')
+   24 |             "time.google.com",
+      |             ^~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/components/esp_netif/include/esp_netif_sntp.h:46:24: note: in definition of macro 'ESP_NETIF_SNTP_DEFAULT_CONFIG_MULTIPLE'
+   46 |             .servers = list_of_servers,                 \
+      |                        ^~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:22:9: note: in expansion of macro 'ESP_SNTP_SERVER_LIST'
+   22 |         ESP_SNTP_SERVER_LIST(
+      |         ^~~~~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:25:13: warning: excess elements in array initializer
+   25 |             "216.239.35.0"   /* time.google.com IP — no DNS needed */
+      |             ^~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/components/esp_netif/include/esp_netif_sntp.h:46:24: note: in definition of macro 'ESP_NETIF_SNTP_DEFAULT_CONFIG_MULTIPLE'
+   46 |             .servers = list_of_servers,                 \
+      |                        ^~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:22:9: note: in expansion of macro 'ESP_SNTP_SERVER_LIST'
+   22 |         ESP_SNTP_SERVER_LIST(
+      |         ^~~~~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:25:13: note: (near initialization for 'config.servers')
+   25 |             "216.239.35.0"   /* time.google.com IP — no DNS needed */
+      |             ^~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/components/esp_netif/include/esp_netif_sntp.h:46:24: note: in definition of macro 'ESP_NETIF_SNTP_DEFAULT_CONFIG_MULTIPLE'
+   46 |             .servers = list_of_servers,                 \
+      |                        ^~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/ntp_sync.c:22:9: note: in expansion of macro 'ESP_SNTP_SERVER_LIST'
+   22 |         ESP_SNTP_SERVER_LIST(
+      |         ^~~~~~~~~~~~~~~~~~~~
+[5/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/wifi_portal.c.obj
+[6/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/notif_bar.c.obj
+[7/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui_calendar.c.obj
+[8/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c:792:13: warning: 'cb_del_rem' defined but not used [-Wunused-function]
+  792 | static void cb_del_rem(lv_event_t *e)
+      |             ^~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c:733:13: warning: 'async_open_panchang' defined but not used [-Wunused-function]
+  733 | static void async_open_panchang(void *d)
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c:181:13: warning: 'async_open_media' defined but not used [-Wunused-function]
+  181 | static void async_open_media(void *d)     { (void)d; open_media(); }
+      |             ^~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c:180:13: warning: 'async_open_reminders' defined but not used [-Wunused-function]
+  180 | static void async_open_reminders(void *d) { (void)d; open_reminders(); }
+      |             ^~~~~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c:179:13: warning: 'async_open_calendar' defined but not used [-Wunused-function]
+  179 | static void async_open_calendar(void *d)  { (void)d; open_calendar(); }
+      |             ^~~~~~~~~~~~~~~~~~~
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c:178:13: warning: 'async_open_home' defined but not used [-Wunused-function]
+  178 | static void async_open_home(void *d)      { (void)d; open_home(); }
+      |             ^~~~~~~~~~~~~~~
+[9/13] Linking C static library esp-idf\main\libmain.a
+[10/13] Generating esp-idf/esp_system/ld/sections.ld
+[11/13] Linking CXX executable sinebyCos_calendar.elf
+FAILED: sinebyCos_calendar.elf 
+C:\WINDOWS\system32\cmd.exe /C "cd . && C:\Espressif\tools\xtensa-esp-elf\esp-14.2.0_20251107\xtensa-esp-elf\bin\xtensa-esp32s3-elf-g++.exe -mlongcalls  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -nostartfiles    -Wl,--cref -Wl,--defsym=IDF_TARGET_ESP32S3=0 -Wl,--Map=C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/build/sinebyCos_calendar.map -Wl,--no-warn-rwx-segments -Wl,--orphan-handling=warn -fno-rtti -fno-lto -Wl,--gc-sections -Wl,--warn-common -T esp32s3.peripherals.ld -T esp32s3.rom.ld -T esp32s3.rom.api.ld -T esp32s3.rom.bt_funcs.ld -T esp32s3.rom.libgcc.ld -T esp32s3.rom.wdt.ld -T esp32s3.rom.version.ld -T esp32s3.rom.ble_master.ld -T esp32s3.rom.ble_50.ld -T esp32s3.rom.ble_smp.ld -T esp32s3.rom.ble_dtm.ld -T esp32s3.rom.ble_test.ld -T esp32s3.rom.ble_scan.ld -T esp32s3.rom.libc.ld -T esp32s3.rom.newlib.ld -T memory.ld -T sections.ld @CMakeFiles\sinebyCos_calendar.elf.rsp -o sinebyCos_calendar.elf && cd ."
+C:/Espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.c.obj):(.literal.app_main+0x44): undefined reference to `wifi_clear_creds'
+C:/Espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld.exe: esp-idf/main/libmain.a(main.c.obj): in function `app_main':
+C:/Espressif/frameworks/esp-idf-v5.5.2/examples/project/main/main.c:1046:(.text.app_main+0x1da): undefined reference to `wifi_clear_creds'
+collect2.exe: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.

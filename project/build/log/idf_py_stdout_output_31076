@@ -1,0 +1,111 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.2\tools/idf_monitor.py -p com4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\sinebyCos_calendar.elf C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.2\tools\idf.py' '-p' 'com4'
+[0;32mI (39) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (39) boot: compile time Mar 21 2026 11:31:41[0m
+[0;32mI (39) boot: Multicore bootloader[0m
+[0;32mI (40) boot: chip revision: v0.1[0m
+[0;32mI (40) boot: efuse block revision: v1.2[0m
+[0;32mI (41) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (42) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (43) boot: Partition Table:[0m
+[0;32mI (43) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (44) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (45) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (46) boot:  2 factory          factory app      00 00 00010000 00e00000[0m
+[0;32mI (48) boot: End of partition table[0m
+[0;32mI (48) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=aa768h (698216) map[0m
+[0;32mI (171) esp_image: segment 1: paddr=000ba790 vaddr=3fc9d100 size=05460h ( 21600) load[0m
+[0;32mI (176) esp_image: segment 2: paddr=000bfbf8 vaddr=40374000 size=00420h (  1056) load[0m
+[0;32mI (177) esp_image: segment 3: paddr=000c0020 vaddr=42000020 size=db7a4h (898980) map[0m
+[0;32mI (336) esp_image: segment 4: paddr=0019b7cc vaddr=40374420 size=18cc4h (101572) load[0m
+[0;32mI (358) esp_image: segment 5: paddr=001b4498 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (369) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (369) boot: Disabling RNG early entropy source...[0m
+[0;32mI (821) main_task: Started on CPU0[0m
+[0;32mI (822) main_task: Calling app_main()[0m
+[0;32mI (822) Main: SBC-FW v1.4.0 boot[0m
+[0;32mI (857) Main: Loaded 5 reminders total (5 builtin)[0m
+[0;32mI (3884) Touch: FT3267 found, chip id=0x11[0m
+[0;32mI (3885) Display: Display ready 480x480[0m
+[0;32mI (9431) pp: pp rom version: e7ae62f[0m
+[0;32mI (9435) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (9437) wifi:wifi driver task: 3fcee66c, prio:23, stack:6656, core=0[0m
+[0;32mI (9467) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (9468) wifi:wifi certification version: v7.0[0m
+[0;32mI (9468) wifi:config NVS flash: enabled[0m
+[0;32mI (9468) wifi:config nano formatting: disabled[0m
+[0;32mI (9469) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (9469) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (9469) wifi:Init management short buffer num: 32[0m
+[0;32mI (9470) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (9470) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (9470) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (9471) wifi:Init static rx buffer num: 6[0m
+[0;32mI (9471) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (9472) wifi_init: rx ba win: 6[0m
+[0;32mI (9473) wifi_init: accept mbox: 6[0m
+[0;32mI (9473) wifi_init: tcpip mbox: 32[0m
+[0;32mI (9473) wifi_init: udp mbox: 6[0m
+[0;32mI (9473) wifi_init: tcp mbox: 6[0m
+[0;32mI (9473) wifi_init: tcp tx win: 5760[0m
+[0;32mI (9473) wifi_init: tcp rx win: 5760[0m
+[0;32mI (9473) wifi_init: tcp mss: 1440[0m
+[0;32mI (9474) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (9474) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (9476) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (9528) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (9529) wifi:enable tsf[0m
+[0;32mI (9555) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9557) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (9615) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (9629) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (9687) wifi:connected with Saiteja, aid = 1, channel 1, BW20, bssid = 82:ca:e7:a4:6b:e7[0m
+[0;32mI (9689) wifi:security: WPA2-PSK, phy: bgn, rssi: -60[0m
+[0;32mI (9689) wifi:pm start, type: 1[0m
+
+[0;32mI (9689) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (9691) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (9712) wifi:<ba-add>idx:0 (ifx:0, 82:ca:e7:a4:6b:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (9757) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (9758) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (10729) WiFi: Connected: Saiteja[0m
+[0;32mI (10730) esp_netif_handlers: sta ip: 192.168.29.133, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (10746) Main: Loaded 5 reminders total (5 builtin)[0m
+[0;32mI (10747) Main: Boot complete[0m
+[0;32mI (13656) NTP: Time synchronized[0m
+[0;32mI (14482) GeoLoc: Geo response: {"city":"Hyderabad","lat":17.3843,"lon":78.4583}[0m
+[0;32mI (14484) GeoLoc: Location: Hyderabad (17.3843, 78.4583)[0m
+[0;32mI (14786) Panchang: Device time: 22-03-2026 14:35:48 IST (wday=0)[0m
+[0;32mI (14787) Panchang: URL: https://www.drikpanchang.com/panchang/day-panchang.html?geoname-id=1269750&lang=en&date=22-03-2026  city: Hyderabad[0m
+[0;32mI (14789) Panchang: Fetching: https://www.drikpanchang.com/panchang/day-panchang.html?geoname-id=1269750&lang=en&date=22-03-2026[0m
+[0;32mI (14851) wifi:<ba-add>idx:1 (ifx:0, 82:ca:e7:a4:6b:e7), tid:3, ssn:0, winSize:64[0m
+[0;32mI (15068) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (16747) Panchang: HTTP 200, len=64905[0m
+[0;32mI (16747) Panchang: HTML tail[-500]: p and Liquids</span></div><div class="dpTableCell dpTableKey">Phaladhipati</div><div class="dpTableCell dpTableValue">Budha<div class="dpElementInfoPopupWrapper" data-element-info="0x50ab730a=0x90000004"><span class="dpTableElementUnicodeImage">🍎</span></div> - <span class="dpValueSuffixHighlight">Fruits and Flowers</span></div></div></div></div><div class="dpRashiNakshatraCardWrapper"><h3 class="dpTableCardTitle">Rashi and Nakshatra</h3><span class="dpTableCardHideIcon"></span><div class="dp[0m
+[0;32mI (16759) Panchang: Found 'dpPanchang' at offset 50940: dpPanchangamCanvas" id="dp-panchangam-shuddhi-canvas"></canvas></div><div class="dpTableCardWrapper"><div class="dpSunriseMoonriseCardWrapper"><h3 class="dpTableCardTitle">Sunrise and Moonrise</h3><sp[0m
+[0;32mI (16772) Panchang: Anchored at offset 51021, context: dpTableCardWrapper"><div class="dpSunriseMoonriseCardWrapper"><h3 class="dpTable[0m
+[0;32mI (16786) Panchang: Parsing section of 30000 bytes[0m
+[0;32mI (16787) PParser: key[00]=[Sunrise][0m
+[0;32mI (16787) PParser: key[01]=[Moonrise][0m
+[0;32mI (16787) PParser: key[02]=[Tithi][0m
+[0;32mI (16787) PVal: Key matched [Tithi], val_div=found[0m
+[0;32mI (16788) PParser: key[04]=[Yoga][0m
+[0;32mI (16788) PParser: key[06]=[Weekday][0m
+[0;32mI (16788) PParser: key[07]=[Paksha][0m
+[0;32mI (16788) PParser: key[08]=[Vikram Samvat][0m
+[0;32mI (16788) PParser: key[09]=[Shaka Samvat][0m
+[0;32mI (16789) PParser: key[10]=[Gujarati Samvat][0m
+[0;32mI (16789) PParser: key[11]=[Pravishte/Gate][0m
+[0;32mI (16789) PParser: key[12]=[Raja][0m
+[0;32mI (16789) PParser: key[13]=[Mantri][0m
+[0;32mI (16789) PParser: key[14]=[Sasyadhipati][0m
+[0;32mI (16789) PParser: key[15]=[Dhanadhipati][0m
+[0;32mI (16790) PParser: key[16]=[Rasadhipati][0m
+[0;32mI (16790) PParser: key[00]=[Sunrise][0m
+[0;32mI (16790) PParser: key[01]=[Moonrise][0m
+[0;32mI (16790) PParser: key[02]=[Tithi][0m
+[0;32mI (16791) PParser: key[04]=[Yoga][0m
+[0;32mI (16791) PParser: key[06]=[Weekday][0m
+[0;32mI (16791) PParser: key[07]=[Paksha][0m
+[0;32mI (16

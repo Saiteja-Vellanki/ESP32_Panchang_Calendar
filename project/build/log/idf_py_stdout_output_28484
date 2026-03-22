@@ -1,0 +1,105 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.2\tools/idf_monitor.py -p com4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\sinebyCos_calendar.elf C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.2\tools\idf.py' '-p' 'com4'
+[0;32mI (39) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (39) boot: compile time Mar 21 2026 11:31:41[0m
+[0;32mI (39) boot: Multicore bootloader[0m
+[0;32mI (40) boot: chip revision: v0.1[0m
+[0;32mI (40) boot: efuse block revision: v1.2[0m
+[0;32mI (42) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (42) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (46) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (47) boot:  2 factory          factory app      00 00 00010000 00e00000[0m
+[0;32mI (49) boot: End of partition table[0m
+[0;32mI (49) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=aa3e8h (697320) map[0m
+[0;32mI (172) esp_image: segment 1: paddr=000ba410 vaddr=3fc9d100 size=05460h ( 21600) load[0m
+[0;32mI (177) esp_image: segment 2: paddr=000bf878 vaddr=40374000 size=007a0h (  1952) load[0m
+[0;32mI (178) esp_image: segment 3: paddr=000c0020 vaddr=42000020 size=db040h (897088) map[0m
+[0;32mI (338) esp_image: segment 4: paddr=0019b068 vaddr=403747a0 size=18944h (100676) load[0m
+[0;32mI (360) esp_image: segment 5: paddr=001b39b4 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (371) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (371) boot: Disabling RNG early entropy source...[0m
+[0;32mI (822) main_task: Started on CPU0[0m
+[0;32mI (823) main_task: Calling app_main()[0m
+[0;32mI (823) Main: SBC-FW v1.4.0 boot[0m
+[0;32mI (858) Main: Loaded 5 reminders total (5 builtin)[0m
+[0;32mI (3885) Touch: FT3267 found, chip id=0x11[0m
+[0;32mI (3886) Display: Display ready 480x480[0m
+[0;32mI (9432) pp: pp rom version: e7ae62f[0m
+[0;32mI (9436) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (9438) wifi:wifi driver task: 3fcee66c, prio:23, stack:6656, core=0[0m
+[0;32mI (9469) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (9470) wifi:wifi certification version: v7.0[0m
+[0;32mI (9470) wifi:config NVS flash: enabled[0m
+[0;32mI (9471) wifi:config nano formatting: disabled[0m
+[0;32mI (9471) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (9471) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (9472) wifi:Init management short buffer num: 32[0m
+[0;32mI (9472) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (9472) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (9472) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (9473) wifi:Init static rx buffer num: 6[0m
+[0;32mI (9473) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (9475) wifi_init: rx ba win: 6[0m
+[0;32mI (9475) wifi_init: accept mbox: 6[0m
+[0;32mI (9475) wifi_init: tcpip mbox: 32[0m
+[0;32mI (9476) wifi_init: udp mbox: 6[0m
+[0;32mI (9477) wifi_init: tcp mbox: 6[0m
+[0;32mI (9478) wifi_init: tcp tx win: 5760[0m
+[0;32mI (9478) wifi_init: tcp rx win: 5760[0m
+[0;32mI (9479) wifi_init: tcp mss: 1440[0m
+[0;32mI (9480) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (9480) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (9483) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (9535) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (9536) wifi:enable tsf[0m
+[0;32mI (9549) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9551) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (9556) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (9567) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (9669) wifi:connected with Saiteja, aid = 1, channel 1, BW20, bssid = 82:ca:e7:a4:6b:e7[0m
+[0;32mI (9671) wifi:security: WPA2-PSK, phy: bgn, rssi: -56[0m
+[0;32mI (9671) wifi:pm start, type: 1[0m
+
+[0;32mI (9671) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (9672) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (9689) wifi:<ba-add>idx:0 (ifx:0, 82:ca:e7:a4:6b:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (9731) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (9733) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (10717) WiFi: Connected: Saiteja[0m
+[0;32mI (10718) esp_netif_handlers: sta ip: 192.168.29.133, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (10732) Main: Loaded 5 reminders total (5 builtin)[0m
+[0;32mI (10732) Main: Boot complete[0m
+[0;32mI (15627) NTP: Time synchronized[0m
+[0;32mI (16500) GeoLoc: Geo response: {"city":"Hyderabad","lat":17.3843,"lon":78.4583}[0m
+[0;32mI (16503) GeoLoc: Location: Hyderabad (17.3843, 78.4583)[0m
+[0;32mI (16804) Panchang: URL: https://panchang.astrosage.com/?date=21-03-2026&city_name=Hyderabad&lang=en[0m
+[0;32mI (18433) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (22707) Panchang: HTTP status=200 bytes=81894[0m
+[0;32mI (22708) Panchang: HTML start: [0m
+
+		<!DOCTYPE html>
+
+
+
+
+
+
+<html>
+<head>
+
+
+
+
+
+<title>Panchang: Online Panchangam & Vedic Calendar</title>
+<meta name="description" content="Get 100% accurate online Panchang . This ePa
+[0;33mW (22725) Panchang: Tithi NOT FOUND in HTML[0m
+[0;32mI (22725) Panchang: Found keyword: panchang[0m
+[0;32mI (22755) Panchang: Anchor offset=0[0m
+[0;32mI (22864) Panchang: tithi=[] nak=[] sunrise=[] samvat=[][0m
+[0;32mI (22864) Panchang: Done[0m
+[0;32mI (27817) Touch: cell CLICKED day=21 pos=(381,214)[0m

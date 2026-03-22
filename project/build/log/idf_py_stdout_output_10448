@@ -1,0 +1,96 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.2\tools/idf_monitor.py -p com4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\sinebyCos_calendar.elf C:\Espressif\frameworks\esp-idf-v5.5.2\examples\project\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.2\tools\idf.py' '-p' 'com4'
+ (3856) Touch: FT3267 found, chip id=0x11[0;32mI (3958) Display: DisI (83801) wifi:state: run -> init (0x0)[0m
+[0;32mI (83803) wifi:pm stop, total sleep time: 69181541 us / 74082264 us[0m
+
+[0;32mI (83804) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (83804) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (83807) WiFi: Retry 1/10[0m
+[0;32mI (83837) wifi:flush txq[0m
+[0;32mI (83837) wifi:stop sw txq[0m
+[0;32mI (83838) wifi:lmac stop hw txq[0m
+[0;32mI (39) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (39) boot: compile time Mar 21 2026 11:31:41[0m
+[0;32mI (39) boot: Multicore bootloader[0m
+[0;32mI (40) boot: chip revision: v0.1[0m
+[0;32mI (40) boot: efuse block revision: v1.2[0m
+[0;32mI (41) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (42) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (45) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (46) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (47) boot:  2 factory          factory app      00 00 00010000 00e00000[0m
+[0;32mI (49) boot: End of partition table[0m
+[0;32mI (49) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=99358h (627544) map[0m
+[0;32mI (160) esp_image: segment 1: paddr=000a9380 vaddr=3fc9d100 size=05460h ( 21600) load[0m
+[0;32mI (164) esp_image: segment 2: paddr=000ae7e8 vaddr=40374000 size=01830h (  6192) load[0m
+[0;32mI (166) esp_image: segment 3: paddr=000b0020 vaddr=42000020 size=da768h (894824) map[0m
+[0;32mI (324) esp_image: segment 4: paddr=0018a790 vaddr=40375830 size=178b4h ( 96436) load[0m
+[0;32mI (345) esp_image: segment 5: paddr=001a204c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (356) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (356) boot: Disabling RNG early entropy source...[0m
+[0;32mI (808) main_task: Started on CPU0[0m
+[0;32mI (809) main_task: Calling app_main()[0m
+[0;32mI (809) Main: SBC-FW v1.4.0 boot[0m
+[0;32mI (844) Main: Loaded 5 reminders total (5 builtin)[0m
+[0;32mI (3871) Touch: FT3267 found, chip id=0x11[0m
+[0;32mI (3872) Display: Display ready 480x480[0m
+[0;32mI (9421) pp: pp rom version: e7ae62f[0m
+[0;32mI (9422) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (9424) wifi:wifi driver task: 3fcee66c, prio:23, stack:6656, core=0[0m
+[0;32mI (9456) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (9456) wifi:wifi certification version: v7.0[0m
+[0;32mI (9457) wifi:config NVS flash: enabled[0m
+[0;32mI (9457) wifi:config nano formatting: disabled[0m
+[0;32mI (9457) wifi:Init data frame dynamic rx buffer num: 16[0m
+[0;32mI (9457) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (9458) wifi:Init management short buffer num: 32[0m
+[0;32mI (9458) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (9458) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (9458) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (9459) wifi:Init static rx buffer num: 6[0m
+[0;32mI (9459) wifi:Init dynamic rx buffer num: 16[0m
+[0;32mI (9460) wifi_init: rx ba win: 6[0m
+[0;32mI (9461) wifi_init: accept mbox: 6[0m
+[0;32mI (9461) wifi_init: tcpip mbox: 32[0m
+[0;32mI (9461) wifi_init: udp mbox: 6[0m
+[0;32mI (9461) wifi_init: tcp mbox: 6[0m
+[0;32mI (9461) wifi_init: tcp tx win: 5760[0m
+[0;32mI (9461) wifi_init: tcp rx win: 5760[0m
+[0;32mI (9461) wifi_init: tcp mss: 1440[0m
+[0;32mI (9461) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (9461) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (9464) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (9514) wifi:mode : sta (f4:12:fa:cf:1d:3c)[0m
+[0;32mI (9516) wifi:enable tsf[0m
+[0;32mI (9532) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9534) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (9539) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (9554) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (9605) wifi:connected with Saiteja, aid = 1, channel 1, BW20, bssid = 82:ca:e7:a4:6b:e7[0m
+[0;32mI (9608) wifi:security: WPA2-PSK, phy: bgn, rssi: -62[0m
+[0;32mI (9608) wifi:pm start, type: 1[0m
+
+[0;32mI (9608) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (9610) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (9641) wifi:<ba-add>idx:0 (ifx:0, 82:ca:e7:a4:6b:e7), tid:0, ssn:0, winSize:64[0m
+[0;32mI (9689) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (9691) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (10652) WiFi: Connected: Saiteja[0m
+[0;32mI (10652) esp_netif_handlers: sta ip: 192.168.29.133, mask: 255.255.255.0, gw: 192.168.29.1[0m
+[0;32mI (10666) Main: Loaded 5 reminders total (5 builtin)[0m
+[0;32mI (10667) Main: Boot complete[0m
+[0;32mI (16645) NTP: Time synchronized[0m
+[0;32mI (17379) GeoLoc: Geo response: {"city":"Hyderabad","lat":17.3843,"lon":78.4583}[0m
+[0;32mI (17382) GeoLoc: Location: Hyderabad (17.3843, 78.4583)[0m
+[0;32mI (17683) Panchang: URL: https://panchang.astrosage.com/?date=21-03-2026&city_name=Hyderabad&lang=en[0m
+[1;31mE (17796) esp-tls-mbedtls: No server verification option set in esp_tls_cfg_t structure. Check esp_tls API reference[0m
+[1;31mE (17797) esp-tls-mbedtls: Failed to set client configurations, returned [0x8017] (ESP_ERR_MBEDTLS_SSL_SETUP_FAILED)[0m
+[1;31mE (17797) esp-tls: create_ssl_handle failed[0m
+[1;31mE (17797) esp-tls: Failed to open new connection[0m
+[1;31mE (17797) transport_base: Failed to open a new connection[0m
+[1;31mE (17799) HTTP_CLIENT: Connection failed, sock < 0[0m
+[0;32mI (17799) Panchang: HTTP status=0 bytes=0[0m
+[1;31mE (17799) Panchang: Failed: ESP_ERR_HTTP_CONNECT status=0[0m

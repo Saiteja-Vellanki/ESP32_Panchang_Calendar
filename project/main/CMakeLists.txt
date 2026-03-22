@@ -1,0 +1,33 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "wifi_portal.c"
+        "ntp_sync.c"
+        "panchang_fetcher.c"
+        "geo_location.c"
+        "display_driver.c"
+        "ui_calendar.c"
+        "notif_bar.c"
+        "splash.c"
+        "qrcode_gen.c"
+        "xl9535.c"
+        "touch_gt911.c"
+        "logo_img.c"
+        "photo_img.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        nvs_flash
+        esp_wifi
+        esp_http_server
+        esp_http_client
+        lwip
+        esp_netif
+        driver
+        esp_timer
+        app_update
+        lvgl
+        mbedtls
+        esp-tls
+    PRIV_REQUIRES
+        esp_lcd
+)
